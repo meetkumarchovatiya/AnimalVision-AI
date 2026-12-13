@@ -1,0 +1,27 @@
+{
+    "class_names": [
+        "Butterfly",
+        "Cat",
+        "Cow",
+        "Dog",
+        "Elephant",
+        "Hen",
+        "Horse",
+        "sheep",
+        "spider",
+        "squirrel"
+    ],
+    "class_to_index": {
+        "Butterfly": 0,
+        "Cat": 1,
+        "Cow": 2,
+        "Dog": 3,
+        "Elephant": 4,
+        "Hen": 5,
+        "Horse": 6,
+        "sheep": 7,
+        "spider": 8,
+        "squirrel": 9
+    },
+    "image_size": 128
+}

@@ -1,0 +1,313 @@
+
+/* =========================================
+   ANIMALVISION AI - MAIN DESIGN SYSTEM
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #080B16;
+    --surface: #111729;
+    --surface-light: #19233A;
+    --primary: #8B5CF6;
+    --secondary: #38BDF8;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+}
+
+/* MAIN APPLICATION */
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 10% 0%, #211344 0%, transparent 35%),
+        radial-gradient(ellipse at 90% 15%, #102C49 0%, transparent 35%),
+        var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* HIDE STREAMLIT BRANDING */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* TYPOGRAPHY */
+
+h1, h2, h3, p, label {
+    font-family: 'Inter', sans-serif !important;
+}
+
+h1 {
+    color: var(--text) !important;
+    font-weight: 800 !important;
+}
+
+h2, h3 {
+    color: var(--text) !important;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 45px 20px 35px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #6842A5;
+    border-radius: 30px;
+    color: #C4B5FD;
+    background: #261749;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    background: linear-gradient(90deg, #FFFFFF, #C4B5FD, #7DD3FC);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+/* GLASS CARDS */
+
+.glass-card {
+    background: linear-gradient(
+        145deg,
+        rgba(30, 41, 65, 0.88),
+        rgba(15, 23, 42, 0.88)
+    );
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(139, 92, 246, 0.6);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px rgba(91, 33, 182, 0.15);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    font-size: 23px;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* UPLOAD AREA */
+
+div[data-testid="stFileUploader"] {
+    background: rgba(30, 41, 65, 0.65);
+    border: 1px dashed #7C5ACD;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+div[data-testid="stFileUploader"]:hover {
+    border-color: #38BDF8;
+}
+
+/* =========================================
+   ANALYZE IMAGE BUTTON - UPDATED
+========================================= */
+
+div[data-testid="stButton"] > button {
+    background: #263445 !important;
+    background-color: #263445 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #94A3B8 !important;
+    border-radius: 10px !important;
+    min-height: 48px !important;
+    width: 100% !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    transition: all 0.25s ease !important;
+}
+
+/* FORCE BUTTON TEXT TO WHITE */
+
+div[data-testid="stButton"] > button p,
+div[data-testid="stButton"] > button span,
+div[data-testid="stButton"] > button div {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+}
+
+/* BUTTON HOVER EFFECT */
+
+div[data-testid="stButton"] > button:hover {
+    background: #334B68 !important;
+    background-color: #334B68 !important;
+    border: 1px solid #38BDF8 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+}
+
+/* BUTTON FOCUS */
+
+div[data-testid="stButton"] > button:focus {
+    outline: 2px solid #38BDF8 !important;
+    outline-offset: 3px;
+}
+
+/* METRICS */
+
+div[data-testid="stMetric"] {
+    background: rgba(30, 41, 65, 0.7);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    padding: 18px;
+    border-radius: 15px;
+}
+
+/* TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    background: transparent;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: #151E32;
+    border-radius: 10px;
+    color: #CBD5E1;
+    padding: 10px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #382269 !important;
+    color: #FFFFFF !important;
+}
+
+/* ANIMAL CATEGORY CARDS */
+
+.animal-card {
+    background: #151E32;
+    border: 1px solid #29364B;
+    border-radius: 14px;
+    padding: 18px 10px;
+    text-align: center;
+    color: #E2E8F0;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.animal-card:hover {
+    background: #29204B;
+    border-color: #8B5CF6;
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+
+.custom-footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 13px;
+    padding: 30px 0 10px;
+    border-top: 1px solid #253047;
+    margin-top: 45px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 25px 10px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .glass-card {
+        padding: 17px;
+    }
+}
+
+
+/* =========================================
+   DEVELOPER FOOTER
+========================================= */
+
+.developer-footer {
+    margin-top: 45px;
+    padding: 18px 10px 8px;
+    text-align: center;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    color: #64748B;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.developer-name {
+    color: #94A3B8;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.developer-footer a {
+    color: #8193AD;
+    text-decoration: none;
+    margin: 0 9px;
+    transition: all 0.25s ease;
+}
+
+.developer-footer a:hover {
+    color: #38BDF8;
+    text-decoration: none;
+}
+
+.developer-links {
+    margin-top: 10px;
+}
+
+.developer-footer .footer-dot {
+    color: #475569;
+    margin: 0 3px;
+}
+
+.developer-credit {
+    margin-top: 8px;
+    color: #475569;
+    font-size: 11px;
+}
